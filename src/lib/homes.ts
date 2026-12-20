@@ -6,6 +6,8 @@ export type Home = {
   href: string;
   /** Preview image in public/homes/ */
   image?: string;
+  /** Optional film (.mp4) in public/homes/ */
+  film?: string;
 };
 
 // To add a home: drop its .html (and an optional preview .jpg) into
@@ -17,5 +19,6 @@ export const HOMES: Home[] = [
     description: "3D walkthrough.",
     href: "/homes/326-27th.html",
     image: "/homes/326-27th.jpg",
+    film: "/homes/326-27th.mp4",
   },
 ];

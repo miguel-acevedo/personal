@@ -27,6 +27,16 @@ export default function HomesIndex() {
                 </p>
               )}
             </a>
+            <div className="mt-2 flex gap-4 text-sm">
+              <a href={home.href} className="underline underline-offset-4">
+                3D tour
+              </a>
+              {home.film && (
+                <a href={home.film} className="underline underline-offset-4">
+                  Watch film
+                </a>
+              )}
+            </div>
           </li>
         ))}
       </ul>
