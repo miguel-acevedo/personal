@@ -21,4 +21,11 @@ export const HOMES: Home[] = [
     image: "/homes/326-27th.jpg",
     film: "/homes/326-27th.mp4",
   },
+  {
+    slug: "studio",
+    title: "Studio",
+    description: "3D walkthrough.",
+    href: "/homes/studio.html",
+    image: "/homes/studio.jpg",
+  },
 ];
